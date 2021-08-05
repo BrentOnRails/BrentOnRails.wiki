@@ -8,7 +8,7 @@ Welcome to the BrentOnRails wiki!
 * bullet points
 * another one
 
-[https://images.unsplash.com/](Link to upslash)
+[Unsplash](https://images.unsplash.com)
 
 > Quote block
 
